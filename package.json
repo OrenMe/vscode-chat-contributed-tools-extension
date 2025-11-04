@@ -10,15 +10,12 @@
     "Other"
   ],
   "activationEvents": [],
-  "enabledApiProposals": [
-		"chatParticipantPrivate"
-	],
   "main": "./out/extension.js",
   "contributes": {
-    "chatModes": [{
-      "name": "my-chatmode",
-      "description": "My chat mode",
-      "path": "./prompts/my-chatmode.chatmode.md"
+    "chatAgents": [{
+      "name": "my-chatagent",
+      "description": "My chat agent",
+      "path": "./prompts/my-chatagent.chatagent.md"
     }],
     "chatPromptFiles": [{
       "name": "my-prompt",
